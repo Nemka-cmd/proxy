@@ -6,6 +6,13 @@ proxies:
   port: 14430
   tls: false
   sni: 95.174.68.188
+- name: 🇦🇪[www.v2nodes.com] vless-AE-1...
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  server: 84.235.244.108
+  port: 22573
+  tls: false
+  sni: uae.unixzone.us
 - name: '🏳[www.v2nodes.com] vless- #1'
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -104,6 +111,13 @@ proxies:
   port: 4443
   tls: false
   sni: ''
+- name: 🇮🇹[www.v2nodes.com] vless-IT-1...
+  type: vless
+  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  server: 82.118.16.189
+  port: 443
+  tls: true
+  sni: www.cloudflare.com
 - name: '🏳[www.v2nodes.com] vless- #2'
   type: vless
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
@@ -682,12 +696,6 @@ proxies:
   password: n87cM0Lv7Y3T
   server: 66.163.117.245
   port: 443
-- name: '🏳[www.v2nodes.com] ss- #8'
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  server: 198.244.201.129
-  port: 19999
 - name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
   type: ss
   cipher: aes-256-gcm
@@ -1054,6 +1062,12 @@ proxies:
   password: oZIoA69Q8yhcQV8ka3Pa3A
   server: 178.83.185.156
   port: 8080
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 82.38.31.201
+  port: 8080
 - name: '🏳[www.v2nodes.com] ss- #13'
   type: ss
   cipher: chacha20-ietf-poly1305
@@ -1346,13 +1360,6 @@ proxies:
   port: 443
   tls: true
   sni: itunes.apple.com
-- name: 香港2|@ripaojiedian
-  type: vless
-  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
-  server: 191.223.39.246
-  port: 443
-  tls: true
-  sni: www.17173.com
 - name: 🇺🇸US_1|2.0MB/s
   type: ss
   cipher: aes-256-gcm
@@ -1541,13 +1548,6 @@ proxies:
   port: 52014
   tls: true
   sni: cloudflare.com
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
-  server: 187.55.160.223
-  port: 443
-  tls: true
-  sni: thistle-reach.cdn.cachefleet.com
 - name: '🇩🇪 德国 | DEU #2'
   type: vless
   uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
@@ -1590,13 +1590,6 @@ proxies:
   port: 52014
   tls: true
   sni: cloudflare.com
-- name: 🇩🇪 德国 | DEU 9
-  type: vless
-  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
-  server: 187.55.160.57
-  port: 443
-  tls: true
-  sni: dune-vale.cdn.cachefleet.com
 - name: '🇩🇪 德国 | DEU #8'
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
@@ -1643,6 +1636,13 @@ proxies:
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   server: 152.175.12.244
   port: 55619
+- name: '🇳🇱 荷兰 | NLD #1'
+  type: vless
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  server: foriran.captain-na.com
+  port: 49448
+  tls: true
+  sni: www.cloudflare.com
 - name: '🇵🇱 波兰 | POL #2'
   type: vless
   uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
@@ -1699,25 +1699,12 @@ proxies:
   port: 443
   tls: true
   sni: api.visteno.site
-- name: '🇩🇪 德国 | DEU #1'
-  type: vless
-  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
-  server: 187.55.160.223
-  port: 443
-  tls: true
-  sni: thistle-reach.cdn.cachefleet.com
-- name: '🇩🇪 德国 | DEU #7'
-  type: vless
-  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
-  server: 187.55.160.57
-  port: 443
-  tls: true
-  sni: dune-vale.cdn.cachefleet.com
 proxy-groups:
 - name: Auto
   type: url-test
   proxies:
   - 🏳[www.v2nodes.com] vless-
+  - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '🏳[www.v2nodes.com] vless- #1'
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
@@ -1732,6 +1719,7 @@ proxy-groups:
   - 🇫🇷[www.v2nodes.com] vless-FR-1...
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   - 🇬🇧[www.v2nodes.com] vless-GB-1...
+  - 🇮🇹[www.v2nodes.com] vless-IT-1...
   - '🏳[www.v2nodes.com] vless- #2'
   - '🏳[www.v2nodes.com] vless- #3'
   - 🇱🇰[www.v2nodes.com] vless-LK-7...
@@ -1824,7 +1812,6 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🏳[www.v2nodes.com] ss- #7'
-  - '🏳[www.v2nodes.com] ss- #8'
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
@@ -1886,6 +1873,7 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394...
   - '🏳[www.v2nodes.com] ss- #13'
   - 🇳🇱[www.v2nodes.com] ss-NL-1143...
   - 🇳🇿[www.v2nodes.com] ss-NZ-1626...
@@ -1933,7 +1921,6 @@ proxy-groups:
   - 日本2|@ripaojiedian
   - 日本5|@ripaojiedian
   - 日本|@ripaojiedian
-  - 香港2|@ripaojiedian
   - 🇺🇸US_1|2.0MB/s
   - 🇲🇽MX_1|2.5MB/s
   - 🇷🇺RU_1|1.0MB/s
@@ -1962,14 +1949,12 @@ proxy-groups:
   - '🇨🇦 加拿大 | CAN #1'
   - '🇨🇦 加拿大 | CAN #3'
   - '🇨🇦 加拿大 | CAN #4'
-  - 🇩🇪 德国 | DEU
   - '🇩🇪 德国 | DEU #2'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
   - '🇩🇪 德国 | DEU #6'
-  - 🇩🇪 德国 | DEU 9
   - '🇩🇪 德国 | DEU #8'
   - 🇩🇪 德国 | DEU 11
   - '🇭🇰 香港 | HKG #1'
@@ -1977,6 +1962,7 @@ proxy-groups:
   - '🇮🇳 印度 | IND #1'
   - '🇱🇹 立陶宛 | LTU #1'
   - '🇳🇬 尼日利亚 | NGA #1'
+  - '🇳🇱 荷兰 | NLD #1'
   - '🇵🇱 波兰 | POL #2'
   - '🇵🇱 波兰 | POL #3'
   - '🇵🇱 波兰 | POL #4'
@@ -1985,8 +1971,6 @@ proxy-groups:
   - '🇷🇺 俄罗斯 | RUS #3'
   - '🇹🇭 泰国 | THA #1'
   - '🇨🇿 捷克 | CZE #1'
-  - '🇩🇪 德国 | DEU #1'
-  - '🇩🇪 德国 | DEU #7'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
