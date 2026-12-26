@@ -69,13 +69,6 @@ proxies:
   port: 25012
   tls: true
   sni: daa92e0e9a3f276b529e6a07.excloud.fun
-- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
-  type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  server: ov-france1.09vpn.com
-  port: 80
-  tls: false
-  sni: ov-france1.09vpn.com
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
@@ -929,12 +922,6 @@ proxies:
   password: '123456'
   server: 8.216.17.189
   port: 5555
-- name: '🏳[www.v2nodes.com] ss- #2'
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  server: 115.161.136.145
-  port: 10099
 - name: 🇱🇰[www.v2nodes.com] ss-LK-1626...
   type: ss
   cipher: aes-256-gcm
@@ -1036,6 +1023,12 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   server: 82.38.31.213
+  port: 8080
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 82.38.31.178
   port: 8080
 - name: 🇳🇱[www.v2nodes.com] ss-NL-1400...
   type: ss
@@ -1181,6 +1174,24 @@ proxies:
   password: aduB9HGxQHjA2SBMRjkHX6
   server: 102.37.156.224
   port: 443
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
+  type: trojan
+  sni: www.biliimg.com
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  server: 152.175.12.244
+  port: 55619
+- name: 🇦🇺[www.v2nodes.com] trojan-AU-...
+  type: trojan
+  sni: www.biliimg.com
+  password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1
+  server: 152.175.12.244
+  port: 55619
+- name: 🇧🇪[www.v2nodes.com] trojan-BE-...
+  type: trojan
+  sni: www.biliimg.com
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  server: 152.175.12.244
+  port: 55619
 - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   type: trojan
   sni: jiangjc.pages.dev
@@ -1193,6 +1204,12 @@ proxies:
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   server: sclass-c2.catcat321.com
   port: 20003
+- name: 🇪🇸[www.v2nodes.com] trojan-ES-...
+  type: trojan
+  sni: www.biliimg.com
+  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
+  server: 152.175.12.244
+  port: 55619
 - name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   type: trojan
   sni: www.biliimg.com
@@ -1217,6 +1234,12 @@ proxies:
   password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
   server: 152.175.12.244
   port: 55619
+- name: 🇸🇪[www.v2nodes.com] trojan-SE-...
+  type: trojan
+  sni: www.biliimg.com
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  server: 152.175.12.244
+  port: 55619
 - name: 🏳[www.v2nodes.com] trojan-
   type: trojan
   sni: ''
@@ -1227,18 +1250,6 @@ proxies:
   type: trojan
   sni: www.biliimg.com
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  server: 152.175.12.244
-  port: 55619
-- name: 🇵🇱[www.v2nodes.com] trojan-PL-...
-  type: trojan
-  sni: www.biliimg.com
-  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
-  server: 152.175.12.244
-  port: 55619
-- name: 🇹🇷[www.v2nodes.com] trojan-TR-...
-  type: trojan
-  sni: www.biliimg.com
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   server: 152.175.12.244
   port: 55619
 - name: 🇿🇦[www.v2nodes.com] trojan-ZA-...
@@ -1288,13 +1299,6 @@ proxies:
   port: 443
   tls: true
   sni: itunes.apple.com
-- name: 🇭🇰 香港|@ripaojiedian
-  type: vless
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
-  server: 191.223.39.79
-  port: 443
-  tls: true
-  sni: www.17173.com
 - name: 🇸🇬 新加坡2|@ripaojiedian
   type: ss
   cipher: aes-256-gcm
@@ -1391,13 +1395,6 @@ proxies:
   port: 443
   tls: true
   sni: www.ubuntu.com
-- name: 台湾2|@ripaojiedian
-  type: vless
-  uuid: 8313ab67-115b-4256-8fd4-211af22466e0
-  server: 104.192.82.94
-  port: 443
-  tls: true
-  sni: www.17173.com
 - name: 美国3|@ripaojiedian
   type: ss
   cipher: aes-256-gcm
@@ -1438,13 +1435,6 @@ proxies:
   port: 52014
   tls: true
   sni: cloudflare.com
-- name: '🇨🇦 加拿大 | CAN #1'
-  type: vless
-  uuid: f9bd681c-8f9c-4043-acc5-c07422add23c
-  server: 72.11.145.148
-  port: 443
-  tls: false
-  sni: ''
 - name: '🇨🇭 瑞士 | CHE #1'
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -1578,12 +1568,6 @@ proxies:
   port: 443
   tls: true
   sni: 5852aax.pl7.fernpath.top
-- name: '🇷🇺 俄罗斯 | RUS #1'
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: wVLeGJNfDXwqQflLCSryq2
-  server: 31.77.143.194
-  port: 41697
 - name: '🇸🇪 瑞典 | SWE #1'
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
@@ -1633,13 +1617,6 @@ proxies:
   port: 8443
   tls: false
   sni: ''
-- name: '🇺🇸 美国 | USA #4'
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  server: 9.247.54.226
-  port: 443
-  tls: true
-  sni: 35295cx.us8.h1clayd.click
 - name: '🇺🇸 美国 | USA #5'
   type: ss
   cipher: aes-256-gcm
@@ -1729,7 +1706,6 @@ proxy-groups:
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 🇫🇷[www.v2nodes.com] vless-FR-1...
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   - 🇬🇧[www.v2nodes.com] vless-GB-1...
   - 🇬🇷[www.v2nodes.com] vless-GR-1...
@@ -1868,7 +1844,6 @@ proxy-groups:
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
-  - '🏳[www.v2nodes.com] ss- #2'
   - 🇱🇰[www.v2nodes.com] ss-LK-1626...
   - 🇲🇩[www.v2nodes.com] ss-MD-1626...
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
@@ -1886,6 +1861,7 @@ proxy-groups:
   - '🏳[www.v2nodes.com] ss- #5'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
   - 🇳🇱[www.v2nodes.com] ss-NL-1394...
   - '🏳[www.v2nodes.com] ss- #6'
@@ -1910,16 +1886,19 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
   - 🇻🇳[www.v2nodes.com] ss-VN-1625...
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 🇦🇪[www.v2nodes.com] trojan-AE-...
+  - 🇦🇺[www.v2nodes.com] trojan-AU-...
+  - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   - JP_speednode_0046
+  - 🇪🇸[www.v2nodes.com] trojan-ES-...
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇬🇧[www.v2nodes.com] trojan-GB-...
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
+  - 🇸🇪[www.v2nodes.com] trojan-SE-...
   - 🏳[www.v2nodes.com] trojan-
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
-  - 🇵🇱[www.v2nodes.com] trojan-PL-...
-  - 🇹🇷[www.v2nodes.com] trojan-TR-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
   - 日本3|@ripaojiedian
   - 美国1|@ripaojiedian
@@ -1927,7 +1906,6 @@ proxy-groups:
   - 日本1|@ripaojiedian
   - 美国|@ripaojiedian
   - 日本2|@ripaojiedian
-  - 🇭🇰 香港|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
   - 🇸🇬 新加坡3|@ripaojiedian
   - 美国5|@ripaojiedian
@@ -1942,14 +1920,12 @@ proxy-groups:
   - 新加坡|@ripaojiedian
   - 新加坡2|@ripaojiedian
   - 台湾|@ripaojiedian
-  - 台湾2|@ripaojiedian
   - 美国3|@ripaojiedian
   - 美国6|@ripaojiedian
   - '🇦🇹 奥地利 | AUT #1'
   - 🇺🇸US_3|1.1MB/s
   - 🇩🇪DE_5|1.1MB/s
   - '🇧🇷 巴西 | BRA #1'
-  - '🇨🇦 加拿大 | CAN #1'
   - '🇨🇭 瑞士 | CHE #1'
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪 德国 | DEU #2'
@@ -1969,7 +1945,6 @@ proxy-groups:
   - '🇵🇱 波兰 | POL #1'
   - '🇵🇱 波兰 | POL #2'
   - '🇵🇱 波兰 | POL #3'
-  - '🇷🇺 俄罗斯 | RUS #1'
   - '🇸🇪 瑞典 | SWE #1'
   - '🇸🇬 新加坡 | SGP #1'
   - '🇸🇬 新加坡 | SGP #2'
@@ -1977,7 +1952,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
-  - '🇺🇸 美国 | USA #4'
   - '🇺🇸 美国 | USA #5'
   - '🇺🇸 美国 | USA #6'
   - '🇺🇸 美国 | USA #8'
