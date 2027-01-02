@@ -874,18 +874,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 217.217.212.36
   port: 19999
-- name: 🇳🇱[www.v2nodes.com] ss-NL-1564...
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  server: 82.38.31.46
-  port: 8080
-- name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  server: 82.38.31.162
-  port: 443
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  server: 156.67.120.205
+  port: 51628
 - name: '🏳[www.v2nodes.com] ss- #9'
   type: ss
   cipher: chacha20-ietf-poly1305
@@ -1164,26 +1158,146 @@ proxies:
   port: 443
   tls: true
   sni: itunes.apple.com
-- name: 韩国2|@ripaojiedian
+- name: 🇵🇱PL_2|2.4MB/s
   type: vless
-  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
-  server: 124.57.36.207
-  port: 37020
-  tls: true
-  sni: firefly-free-nodes.pages.dev
-- name: 德国2|@ripaojiedian
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
-  server: 34.247.66.20
-  port: 443
-- name: 香港|@ripaojiedian
-  type: vless
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-  server: 191.223.39.205
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  server: 177.202.71.170
   port: 443
   tls: true
-  sni: www.17173.com
+  sni: plcdn-a1.msemse.ru
+- name: 🇩🇪DE_1|2.5MB/s
+  type: vless
+  uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
+  server: 90.98.13.151
+  port: 443
+  tls: true
+  sni: Www.office.net
+- name: 🇺🇸US_3|1.7MB/s
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  server: 82.24.145.119
+  port: 443
+  tls: true
+  sni: a67a39g.us14.garnetvale.icu
+- name: 🇪🇪EE_1|1.9MB/s
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  server: 132.243.65.220
+  port: 8443
+  tls: true
+  sni: ee3.relayhub.icu
+- name: 🇬🇧GB_1|2.1MB/s
+  type: vless
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  server: uk.soonteam.online
+  port: 443
+  tls: true
+  sni: mongodb.com
+- name: 🇷🇺RU_1|1.0MB/s
+  type: vless
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  server: 185.126.66.103
+  port: 8444
+  tls: true
+  sni: ru-366-72e2.tunel-to-russia.site
+- name: 🇺🇸US_39|2.4MB/s
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 68.67.199.70
+  port: 52014
+  tls: true
+  sni: cloudflare.com
+- name: '🇩🇪 德国 | DEU #2'
+  type: vless
+  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+  server: static5.cnavippanel.com
+  port: 6655
+  tls: true
+  sni: tgju.org
+- name: 🇺🇸US_43|1.1MB/s
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  server: 82.24.145.119
+  port: 443
+  tls: true
+  sni: 8cc3e3t.us14.garnetvale.icu
+- name: 🇺🇸US_44|3.2MB/s
+  type: vless
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  server: 2.27.197.1
+  port: 443
+  tls: true
+  sni: 1.1.1.1
+- name: 🇺🇸US_45|2.0MB/s
+  type: vless
+  uuid: a97b4f58-0d47-416f-9ecd-dfdf20f31bf7
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  tls: true
+  sni: minimize-evenness.cdn-content.com
+- name: 🇺🇸US_46|1.8MB/s
+  type: vless
+  uuid: 1d6659c2-65d4-4e8c-8632-59c6ed5d0e1d
+  server: piracy-android.video-streams.org
+  port: 443
+  tls: true
+  sni: piracy-android.video-streams.org
+- name: 🇺🇸US_47|2.3MB/s
+  type: vless
+  uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
+  server: piracy-android.video-streams.org
+  port: 443
+  tls: true
+  sni: piracy-android.video-streams.org
+- name: 🇺🇸US_48|1.2MB/s
+  type: vless
+  uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
+  server: 146.75.41.242
+  port: 443
+  tls: true
+  sni: piracy-android.video-streams.org
+- name: 🇺🇸US_49|1.8MB/s
+  type: vless
+  uuid: 6e03b469-ef2b-4679-9ded-af8800c3898e
+  server: 146.75.41.242
+  port: 443
+  tls: true
+  sni: adheres-scruple.quick-cdn.net
+- name: 🇺🇸US_50|2.6MB/s
+  type: vless
+  uuid: 7443ec9d-4ded-409b-ac14-a20328502c13
+  server: 146.75.41.242
+  port: 443
+  tls: true
+  sni: adheres-scruple.quick-cdn.net
+- name: 🇩🇪DE_4|1.7MB/s
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 87.86.210.7
+  port: 52014
+  tls: true
+  sni: cloudflare.com
+- name: 🇨🇭CH_1|2.6MB/s
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 178.83.209.88
+  port: 52014
+  tls: true
+  sni: cloudflare.com
+- name: 🇨🇭CH_2|2.8MB/s
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 178.94.213.7
+  port: 52014
+  tls: true
+  sni: cloudflare.com
+- name: 🇸🇪SE_1|1.4MB/s
+  type: vless
+  uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
+  server: 198.202.24.70
+  port: 443
+  tls: true
+  sni: api.sk33t.lol
 - name: '🇧🇷 巴西 | BRA #1'
   type: vless
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
@@ -1240,13 +1354,6 @@ proxies:
   port: 443
   tls: true
   sni: uk.marzex-special.sbs
-- name: '🇩🇪 德国 | DEU #2'
-  type: vless
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
-  server: static5.cnavippanel.com
-  port: 6655
-  tls: true
-  sni: tgju.org
 - name: '🇩🇪 德国 | DEU #3'
   type: vless
   uuid: 06285b43-b428-4512-9e49-715154406d4a
@@ -1358,13 +1465,6 @@ proxies:
   port: 443
   tls: true
   sni: www.googletagmanager.com
-- name: '🇸🇬 新加坡 | SGP #3'
-  type: vless
-  uuid: 627d2f8b-732f-4089-9288-9eb48b9d3a39
-  server: 18.136.202.250
-  port: 443
-  tls: true
-  sni: www.apple.com
 - name: '🇺🇸 美国 | USA #3'
   type: vless
   uuid: fa2031da-273e-40da-8a06-54ab1f2b182e
@@ -1550,8 +1650,7 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1626...
   - '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
-  - 🇳🇱[www.v2nodes.com] ss-NL-1564...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - '🏳[www.v2nodes.com] ss- #9'
   - '🏳[www.v2nodes.com] ss- #10'
   - 🇳🇱[www.v2nodes.com] ss-NL-1452...
@@ -1597,9 +1696,26 @@ proxy-groups:
   - 日本3|@ripaojiedian
   - 日本5|@ripaojiedian
   - 美国1|@ripaojiedian
-  - 韩国2|@ripaojiedian
-  - 德国2|@ripaojiedian
-  - 香港|@ripaojiedian
+  - 🇵🇱PL_2|2.4MB/s
+  - 🇩🇪DE_1|2.5MB/s
+  - 🇺🇸US_3|1.7MB/s
+  - 🇪🇪EE_1|1.9MB/s
+  - 🇬🇧GB_1|2.1MB/s
+  - 🇷🇺RU_1|1.0MB/s
+  - 🇺🇸US_39|2.4MB/s
+  - '🇩🇪 德国 | DEU #2'
+  - 🇺🇸US_43|1.1MB/s
+  - 🇺🇸US_44|3.2MB/s
+  - 🇺🇸US_45|2.0MB/s
+  - 🇺🇸US_46|1.8MB/s
+  - 🇺🇸US_47|2.3MB/s
+  - 🇺🇸US_48|1.2MB/s
+  - 🇺🇸US_49|1.8MB/s
+  - 🇺🇸US_50|2.6MB/s
+  - 🇩🇪DE_4|1.7MB/s
+  - 🇨🇭CH_1|2.6MB/s
+  - 🇨🇭CH_2|2.8MB/s
+  - 🇸🇪SE_1|1.4MB/s
   - '🇧🇷 巴西 | BRA #1'
   - '🇧🇷 巴西 | BRA #2'
   - '🇧🇷 巴西 | BRA #3'
@@ -1608,7 +1724,6 @@ proxy-groups:
   - '🇧🇷 巴西 | BRA #7'
   - '🇧🇷 巴西 | BRA #8'
   - '🇧🇷 巴西 | BRA #10'
-  - '🇩🇪 德国 | DEU #2'
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #5'
   - '🇫🇷 法国 | FRA #3'
@@ -1625,7 +1740,6 @@ proxy-groups:
   - '🇵🇱 波兰 | POL #1'
   - '🇸🇦 SA_259 #1'
   - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
   - '🇺🇸 美国 | USA #3'
   - '🇺🇸 美国 | USA #5'
   - '🇺🇸 美国 | USA #9'
